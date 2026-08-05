@@ -1,0 +1,11 @@
+{
+  "name": "Remix Lion IA Video Editor",
+  "description": "Transform aud, text and images into professional AI videos with advanced editing, 4K resolution, and seamless multi-platform access.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
